@@ -73,11 +73,11 @@
   <ul class="nav nav-pills flex-column mb-auto">
     <li><a href="Dashboard.jsp" class="nav-link"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
     <li><a href="ViewCustomers.jsp" class="nav-link"><i class="bi bi-people"></i> View Accounts</a></li>
-    <li><a href="ManageCustomers.jsp" class="nav-link active"><i class="bi bi-people"></i> Manage Customers</a></li>
+    <li><a href="ManageCustomers.jsp" class="nav-link"><i class="bi bi-people"></i> Manage Customers</a></li>
     <li><a href="OpenAccount.jsp" class="nav-link"><i class="bi bi-bank"></i> Open Accounts</a></li>
     <li><a href="ManageAccounts.jsp" class="nav-link"><i class="bi bi-bank"></i> Manage Accounts</a></li>
     <li><a href="Loans.jsp" class="nav-link"><i class="bi bi-credit-card"></i> Loans</a></li>
-    <li><a href="Transactions.jsp" class="nav-link"><i class="bi bi-credit-card"></i> Transactions</a></li>
+    <li><a href="Transactions.jsp" class="nav-link active"><i class="bi bi-credit-card"></i> Transactions</a></li>
     <li><a href="../Login.jsp" class="nav-link text-warning"><i class="bi bi-box-arrow-right"></i> Logout</a></li>
   </ul>
 </div>

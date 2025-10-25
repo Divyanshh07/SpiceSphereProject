@@ -85,8 +85,8 @@
                     </a>
                     <ul class="dropdown-menu dropdown-menu-end">
                         <% if(session.getAttribute("username") != null) { %>
-                            <li><a class="dropdown-item" href="profile.jsp">Profile</a></li>
-                            <li><a class="dropdown-item" href="settings.jsp">Settings</a></li>
+                            <li><a class="dropdown-item" href="customers\Profile.jsp">Profile</a></li>
+                            <li><a class="dropdown-item" href="customers\CustomerDashboard.jsp">Dashboard</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item text-danger" href="logout.jsp">Logout</a></li>
                         <% } else { %>

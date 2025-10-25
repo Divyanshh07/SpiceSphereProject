@@ -22,7 +22,7 @@
         border-radius: 1rem;
         box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.15);
         background: #fff;
-        margin: 3rem auto;
+        margin: 5rem auto;
     }
     .signup-card h2 {
         font-weight: 700;

@@ -177,8 +177,7 @@
                 <li><a href="Home.jsp" style="color:#fff; text-decoration:none;">Home</a></li>
                 <li><a href="Service.jsp" style="color:#fff; text-decoration:none;">Services</a></li>
                 <li><a href="Promotion.jsp" style="color:#fff; text-decoration:none;">Promotions</a></li>
-                <li><a href="Testimonial.jsp" style="color:#fff; text-decoration:none;">Testimonials</a></li>
-                <li><a href="Gallery.jsp" style="color:#fff; text-decoration:none;">Gallery</a></li>
+                <li><a href="About.jsp" style="color:#fff; text-decoration:none;">About</a></li>
                 <li><a href="Contact.jsp" style="color:#fff; text-decoration:none;">Contact</a></li>
             </ul>
         </div>

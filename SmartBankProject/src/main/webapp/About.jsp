@@ -168,32 +168,43 @@ footer {
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section class="team container">
-        <h2>Meet Our Team</h2>
-        <div class="team-grid">
-            <div class="team-member">
-                <img src="images/team1.jpg" alt="CEO">
-                <h4>Rahul Verma</h4>
-                <p>CEO & Founder</p>
-            </div>
-            <div class="team-member">
-                <img src="images/team2.jpg" alt="CTO">
-                <h4>Priya Sharma</h4>
-                <p>CTO</p>
-            </div>
-            <div class="team-member">
-                <img src="images/team3.jpg" alt="COO">
-                <h4>Anil Kumar</h4>
-                <p>COO</p>
-            </div>
-            <div class="team-member">
-                <img src="images/team4.jpg" alt="CFO">
-                <h4>Neha Singh</h4>
-                <p>CFO</p>
-            </div>
-        </div>
-    </section>
+<!-- Team / Developer Section -->
+<section class="team container" style="background: #f9f9f9; padding: 60px 20px;">
+  <h2 style="font-size: 28px; text-align: center; margin-bottom: 40px; color: #0a3d62;">
+    Meet Our Developer
+  </h2>
+
+  <div style="
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+  ">
+    <!-- Left Side Image -->
+    <div style="flex: 1 1 300px; text-align: center;">
+      <img src="images\Divyansh.jpg" alt="Developer" 
+           style="width: 100%; max-width: 280px; border-radius: 15px; 
+           box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+    </div>
+
+    <!-- Right Side Text -->
+    <div style="flex: 1 1 400px;">
+      <h3 style="color: #222; margin-bottom: 10px;">Divyansh</h3>
+      <p style="color: #777; font-weight: 500; margin-bottom: 15px;">B.Tech CSE Student</p>
+      <p style="font-size: 15px; color: #555; line-height: 1.7;">
+        Divyansh is the developer behind <strong>SmartBank</strong> — an advanced 
+        online banking system built using JSP, Servlets, and MySQL.  
+        The project aims to deliver real-world digital banking experiences such as 
+        secure transactions, AI assistance, and seamless account management.
+      </p>
+    </div>
+  </div>
+</section>
+
+
 
     <!-- Footer -->
     <footer>
